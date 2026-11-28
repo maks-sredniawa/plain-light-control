@@ -40,7 +40,7 @@ close. Whenever `APP_SCHEMA_VERSION` changes, all five hold before the release g
 - [x] **Replace the placeholder mark.** Bulb on yellow, 2026-11-11; provenance in `art/README.md`.
       The palette's tertiary seed is the icon's yellow.
 - [x] **Replace the placeholder domain.** Items deleted 2026-11-11; the home screen is an empty **Lights** list.
-- [ ] **Rewrite `scripts/edge-to-edge.py`'s SCENES** against your screens. Until then the nightly
+- [ ] **Rewrite `scripts/edge-to-edge.py`'s SCENES** against your screens. Until then edge-to-edge
       walks screens that do not exist, and `screenshots.py` cannot shoot a listing.
 - [ ] **Make the artifact allowlists yours.** `aab-permissions.py`'s EXPECTED, FORBIDDEN and
       EXPECTED_ORIENTATION describe the template. Run all four `aab-*.py` scripts against a local
@@ -115,6 +115,9 @@ Console matches. A new permission, foreground service or data type is a Console 
 
 ## After the closed test
 
+- [ ] **Turn on the weekly CI run once the app is live on Play.** Add
+      `schedule: - cron: '47 1 * * 0'` under `on:` in `.github/workflows/ci.yml`. Until then
+      edge-to-edge runs only from the Run workflow button.
 - [ ] **The production-access application is in, with its answers recorded verbatim** in
       [`play-app-content.md`](play-app-content.md). Until it is granted the production track does not
       exist. The app this template was extracted from waited one day; that is one datapoint, not a
