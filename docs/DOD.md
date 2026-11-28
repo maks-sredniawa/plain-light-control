@@ -131,10 +131,10 @@ Console matches. A new permission, foreground service or data type is a Console 
 - [ ] **Turn on the weekly CI run once the app is live on Play.** Add this under `on:` in
       `.github/workflows/ci.yml`; until then edge-to-edge runs only from the Run workflow button.
       GitHub's schedule is best-effort, so a week with no run is not a green week.
-      ```yaml
-      schedule:
-        - cron: '47 1 * * 0'
-      ```
+  ```yaml
+  schedule:
+    - cron: '47 1 * * 0'
+  ```
 
 ## Standing checks that never close
 
